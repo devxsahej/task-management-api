@@ -31,3 +31,11 @@ def update_task(task_id, task_data):
             return task
 
     return None
+
+def delete_task(task_id):
+    for task in tasks:
+        if task["id"] == task_id:
+            tasks.remove(task)
+            return task
+
+    return None

@@ -16,3 +16,8 @@ def create_task(task_data: TaskCreate):
 @router.put("/tasks/{task_id}")
 def update_task(task_id: int, task_data: TaskCreate):
     return task_controller.update_task(task_id, task_data)
+
+
+@router.delete("/tasks/{task_id}")
+def delete_task(task_id: int):
+    return task_controller.delete_task(task_id)
