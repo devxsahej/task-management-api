@@ -13,3 +13,6 @@ from app.schemas.task_schema import TaskCreate
 def create_task(task_data: TaskCreate):
     return task_controller.create_task(task_data)
 
+@router.put("/tasks/{task_id}")
+def update_task(task_id: int, task_data: TaskCreate):
+    return task_controller.update_task(task_id, task_data)

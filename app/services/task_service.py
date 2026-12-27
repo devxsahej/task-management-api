@@ -7,3 +7,6 @@ def get_tasks():
 
 def create_task(task_data):
     return task_repository.create_task(task_data)
+
+def update_task(task_id, task_data):
+    return task_repository.update_task(task_id, task_data)

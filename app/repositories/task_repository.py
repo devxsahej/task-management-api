@@ -20,3 +20,14 @@ def create_task(task_data):
     tasks.append(new_task)
 
     return new_task
+
+
+def update_task(task_id, task_data):
+    for task in tasks:
+        if task["id"] == task_id:
+            task["title"] = task_data.title
+            task["completed"] = task_data.completed
+
+            return task
+
+    return None
